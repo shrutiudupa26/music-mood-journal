@@ -1,0 +1,4 @@
+fastmcp[apps]
+httpx
+python-dotenv
+anthropic

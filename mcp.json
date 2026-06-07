@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "music-mood-journal": {
+      "command": "C:\\Users\\Shruti\\Projects\\music-mood-journal\\.venv\\Scripts\\fastmcp.exe",
+      "args": [
+        "run",
+        "C:\\Users\\Shruti\\Projects\\music-mood-journal\\server.py"
+      ],
+      "env": {
+        "ANTHROPIC_API_KEY": "your_claude_api_key_here"
+      }
+    }
+  }
+}
